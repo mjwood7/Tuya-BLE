@@ -205,8 +205,12 @@ devices_database: dict[str, TuyaBLECategoryInfo] = {
             TuyaBLEProductInfo(
                 name="A1 PRO MAX",
             ),
+            "3jblysur":  # KLLOQUE K10plus-lock product_id
+            TuyaBLEProductInfo(
+                name="K10plus-lock",
+            ),
         },
-    ),    
+    ),
     "szjqr": TuyaBLECategoryInfo(
         products={
             "3yqdo5yt": TuyaBLEProductInfo(  # device product_id

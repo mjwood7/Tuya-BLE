@@ -80,9 +80,23 @@ mapping: dict[str, TuyaBLECategoryLockMapping] = {
                         key="manual_lock"
                     ),
                 ),
-            ]
+            ],
+            "3jblysur":  # KLLOQUE K10plus-lock
+            [
+                TuyaBLELockMapping(
+                    dp_id_unlock=6,
+                    dp_id_lock=46,
+                    dp_id=47,
+                    dp_id_nop=52,
+                    keep_connect=True,
+                    keep_connect_timer=60,
+                    description=LockEntityDescription(
+                        key="manual_lock"
+                    ),
+                ),
+            ],
         }
-    ), 
+    ),
 }
 
 
